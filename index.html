@@ -55,6 +55,48 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:0.9rem 3rem;
 
 @media(max-width:768px){nav{padding:0.3rem 1rem;}.nav-links .hide-mob{display:none;}.nav-links .btn-nav{display:none;}#musicBtn span{display:none;}#musicBtn{padding:0.4rem 0.65rem;}}
 
+/* ── SAKIN APP ── */
+:root{--sakin:#b8a4e6;--sakin-deep:#0e0c1a;}
+.nav-links .nav-sakin{display:inline-flex;align-items:center;gap:0.45rem;color:var(--sakin) !important;
+  border:1px solid rgba(184,164,230,0.45);background:rgba(184,164,230,0.08);
+  padding:0.38rem 0.9rem 0.38rem 0.45rem;border-radius:999px;transition:all 0.2s !important;}
+.nav-links .nav-sakin img{width:20px;height:20px;border-radius:6px;}
+.nav-links .nav-sakin:hover{background:rgba(184,164,230,0.2);color:#e4dafa !important;}
+@media(max-width:768px){.nav-links{gap:0.7rem;}.nav-links .nav-sakin{padding:0.3rem 0.65rem 0.3rem 0.35rem;font-size:0.65rem;letter-spacing:0.08em;}}
+@media(max-width:430px){.nav-links .nav-sakin .ns-app{display:none;}}
+
+.sakin-section{background:radial-gradient(90% 70% at 50% 0%,rgba(184,164,230,0.1),transparent 60%),var(--void);
+  padding-top:6rem;padding-bottom:6rem;scroll-margin-top:60px;}
+.sakin-box{max-width:960px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:2.6rem;align-items:start;
+  background:linear-gradient(160deg,rgba(184,164,230,0.08),rgba(255,255,255,0.015));
+  border:1px solid rgba(184,164,230,0.28);border-radius:24px;padding:2.8rem;
+  box-shadow:0 30px 80px rgba(0,0,0,0.35),0 0 60px rgba(184,164,230,0.06);}
+.sakin-icon{width:112px;height:112px;border-radius:26px;box-shadow:0 12px 40px rgba(184,164,230,0.25);}
+.sakin-box .eyebrow{color:var(--sakin);}
+.sakin-name{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,5vw,3.4rem);font-weight:300;
+  letter-spacing:0.18em;color:var(--cream);line-height:1;}
+.sakin-tag{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.35rem;color:var(--sakin);margin:0.5rem 0 1.4rem;}
+.sakin-box p.sakin-desc{color:var(--mist);line-height:1.8;font-size:0.98rem;margin-bottom:1.4rem;}
+.sakin-feats{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.6rem;list-style:none;}
+.sakin-feats li{font-size:0.76rem;color:var(--cream);background:rgba(184,164,230,0.1);
+  border:1px solid rgba(184,164,230,0.22);border-radius:999px;padding:0.35rem 0.85rem;}
+.sakin-meta{display:flex;flex-wrap:wrap;gap:0.4rem 1.4rem;font-size:0.8rem;color:var(--sage);margin-bottom:1.8rem;}
+.sakin-meta b{color:var(--cream);font-weight:500;}
+.sakin-ctas{display:flex;flex-wrap:wrap;gap:0.8rem;align-items:center;}
+.sakin-store{display:inline-flex;align-items:center;gap:0.55rem;background:var(--cream);color:var(--void);
+  text-decoration:none;border-radius:12px;padding:0.65rem 1.15rem;font-size:0.86rem;font-weight:500;transition:transform 0.2s,box-shadow 0.2s;}
+.sakin-store:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(184,164,230,0.3);}
+.sakin-store svg{width:18px;height:18px;flex-shrink:0;}
+.sakin-web{color:var(--sakin);text-decoration:none;font-size:0.9rem;border-bottom:1px solid rgba(184,164,230,0.4);padding-bottom:2px;margin-left:0.4rem;}
+.sakin-web:hover{color:#e4dafa;}
+.sakin-dev{margin-top:1.8rem;padding-top:1.3rem;border-top:1px solid rgba(184,164,230,0.15);
+  font-size:0.84rem;color:var(--mist);}
+.sakin-dev strong{color:var(--cream);font-weight:500;}
+@media(max-width:720px){
+  .sakin-box{grid-template-columns:1fr;gap:1.4rem;padding:2rem 1.4rem;text-align:left;}
+  .sakin-icon{width:84px;height:84px;border-radius:20px;}
+}
+
 /* ── HERO ── */
 .hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;
   justify-content:center;text-align:center;padding:8rem 2rem 6rem;
@@ -385,6 +427,24 @@ footer p{font-size:0.78rem;color:rgba(184,204,180,0.32);margin-top:1.2rem;}
 @media(max-width:600px){#galPrev{left:-10px;}#galNext{right:-10px;}}
 
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Sakin",
+  "alternateName": "Sakin App",
+  "url": "https://sakin.life",
+  "description": "Meditasyon, nefes, uyku sesleri, günün kartı, doğum haritası ve günlük gökyüzü tek sakin alanda. iOS ve Android'de ücretsiz.",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "HealthApplication",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"},
+  "author": {"@type": "Person", "name": "Arda Çetin"},
+  "sameAs": [
+    "https://apps.apple.com/tr/app/sakin-awareness-exploration/id6765619382",
+    "https://play.google.com/store/apps/details?id=com.sakin.app"
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -400,6 +460,7 @@ footer p{font-size:0.78rem;color:rgba(184,204,180,0.32);margin-top:1.2rem;}
     </a>
   </div>
   <div class="nav-links">
+    <a href="#sakin" class="nav-sakin" title="Sakin App · sakin.life"><img src="sakin-icon.png" alt="" width="20" height="20"><span>Sakin<span class="ns-app"> App</span></span></a>
     <a href="#neden" class="hide-mob" data-tr="Neden?" data-en="Why?">Neden?</a>
     <a href="#biletler" class="hide-mob" data-tr="Biletler" data-en="Tickets">Biletler</a>
     <a href="#galeri" class="hide-mob" data-tr="Galeri" data-en="Gallery">Galeri</a>
@@ -470,6 +531,51 @@ footer p{font-size:0.78rem;color:rgba(184,204,180,0.32);margin-top:1.2rem;}
     <div class="g-label" data-tr="Gece Gökyüzü" data-en="Night Sky">Gece Gökyüzü</div>
   </div>
 </div>
+
+<!-- SAKIN APP -->
+<section class="section sakin-section" id="sakin" aria-labelledby="sakin-title">
+  <div class="sakin-box">
+    <img class="sakin-icon" src="sakin-icon.png" alt="Sakin uygulama ikonu" width="112" height="112" loading="lazy">
+    <div>
+      <div class="eyebrow" data-tr="Kendi Ritminde'den · Yeni Uygulama" data-en="From Kendi Ritminde · New App">Kendi Ritminde'den · Yeni Uygulama</div>
+      <h2 class="sakin-name" id="sakin-title">SAKİN</h2>
+      <div class="sakin-tag" data-tr="Kalbinin sesini dinle." data-en="Listen to the voice of your heart.">Kalbinin sesini dinle.</div>
+      <p class="sakin-desc" data-tr="Sakin; meditasyon, nefes, uyku sesleri, günün kartı, doğum haritası ve günlük gökyüzünü tek bir sakin alanda buluşturan bir iyi oluş uygulaması. Reiki ilkeleri ve Anadolu bilgeliğiyle kurulu, araştırılmış pratiklerle destekli. Gürültülü dünyanın içinde kendine küçük bir alan açman, durup kendi ritmini duyman için." data-en="Sakin is a wellbeing app that brings meditation, breathwork, sleep sounds, a daily card, your birth chart and the daily sky together in one calm space. Built on Reiki principles and Anatolian wisdom, supported by researched practices. A small space of your own inside a noisy world — to pause and hear your own rhythm.">Sakin; meditasyon, nefes, uyku sesleri, günün kartı, doğum haritası ve günlük gökyüzünü tek bir sakin alanda buluşturan bir iyi oluş uygulaması. Reiki ilkeleri ve Anadolu bilgeliğiyle kurulu, araştırılmış pratiklerle destekli. Gürültülü dünyanın içinde kendine küçük bir alan açman, durup kendi ritmini duyman için.</p>
+      <ul class="sakin-feats">
+        <li data-tr="Meditasyon" data-en="Meditation">Meditasyon</li>
+        <li data-tr="9 ritimli nefes" data-en="9 breathing rhythms">9 ritimli nefes</li>
+        <li data-tr="Uyku sesleri" data-en="Sleep sounds">Uyku sesleri</li>
+        <li data-tr="Doğum haritası" data-en="Birth chart">Doğum haritası</li>
+        <li data-tr="Günün kartı" data-en="Daily card">Günün kartı</li>
+        <li data-tr="Gökyüzü raporu" data-en="Daily sky report">Gökyüzü raporu</li>
+        <li data-tr="İçsel Ayna" data-en="Inner Mirror">İçsel Ayna</li>
+        <li data-tr="168 hayvan · 161 bitki · 144 taş" data-en="168 animals · 161 plants · 144 stones">168 hayvan · 161 bitki · 144 taş</li>
+      </ul>
+      <div class="sakin-meta">
+        <span><b>iOS &amp; Android</b></span>
+        <span data-tr="Ücretsiz" data-en="Free">Ücretsiz</span>
+        <span data-tr="7 dil" data-en="7 languages">7 dil</span>
+        <span data-tr="App Store'da ★ 5.0" data-en="★ 5.0 on the App Store">App Store'da ★ 5.0</span>
+      </div>
+      <div class="sakin-ctas">
+        <a class="sakin-store" href="https://apps.apple.com/tr/app/sakin-awareness-exploration/id6765619382" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          App Store
+        </a>
+        <a class="sakin-store" href="https://play.google.com/store/apps/details?id=com.sakin.app" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l.1.1 9.7-9.7v-.2L3.7 2.2zM16.6 15.3l-3.2-3.2v-.2l3.2-3.2.1.1 3.8 2.2c1.1.6 1.1 1.6 0 2.2l-3.8 2.2zM16.7 15.2 13.4 12l-9.8 9.7c.4.4 1 .4 1.7.1zM16.7 8.8 5.3 2.3c-.7-.4-1.3-.3-1.7.1l9.8 9.6z"/></svg>
+          Google Play
+        </a>
+        <a class="sakin-web" href="https://sakin.life" target="_blank" rel="noopener">sakin.life →</a>
+      </div>
+      <div class="sakin-dev">
+        <span data-tr="Geliştirici:" data-en="Developer:">Geliştirici:</span>
+        <strong>Arda Çetin</strong>
+        <span data-tr="· Kendi Ritminde ailesinden, aynı özen ve niyetle geliştirildi." data-en="· Made with the same care and intention, from the Kendi Ritminde family.">· Kendi Ritminde ailesinden, aynı özen ve niyetle geliştirildi.</span>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- WHY -->
 <section class="section why-section" id="neden">
@@ -674,7 +780,7 @@ footer p{font-size:0.78rem;color:rgba(184,204,180,0.32);margin-top:1.2rem;}
     </div>
     <div class="closing-note">
       <div class="closing-emoji">🌿</div>
-      <p data-tr="Seneye görüşürüz, bizi takipte kalın" data-en="See you next year, stay tuned">Seneye görüşürüz, bizi takipte kalın</p>
+      <p data-tr="Tekrar uygun ortam olduğunda buluşmak üzere" data-en="Until we meet again when conditions allow">Tekrar uygun ortam olduğunda buluşmak üzere</p>
     </div>
   </div>
 </section>
